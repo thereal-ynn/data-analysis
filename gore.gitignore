@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git submodules
+no2/
+no4/
+no5/
+no6/
+no7/
+no9/
+no 12/
+
+# Python
+*.egg-info/
+build/
+dist/
